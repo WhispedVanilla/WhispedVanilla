@@ -7,7 +7,7 @@
 <div align="center">
 
 <details>
-  <summary>Click to expand</summary>
+  <summary> </summary>
   <br>
   hi!!
 
