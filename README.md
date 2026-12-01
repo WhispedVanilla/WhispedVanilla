@@ -4,13 +4,23 @@
  <img alt="Profile Banner" src="https://i.postimg.cc/Hj1pSR29/IMG-8814.jpg" 
   </picture width="700">
   <p align="center">
-    <div align="center"
-      
-  <details>
-<summary>Cool Dropdown</summary>
-hii!!
+<div align="center">
+
+<details>
+  <summary>Click to expand</summary>
+  <br>
+  
+  * Item 1
+  * Item 2
+  * Item 3
+
 </details>
 
 </div>
+
+
+
+
+
 
   $\color{#D2DDCF}\text{ Cozy wip for December.. when im not lazy ok  }$
