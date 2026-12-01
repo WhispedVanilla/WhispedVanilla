@@ -1,5 +1,6 @@
-
-![Customers Served](https://komarev.com/ghpvc/?username=WhispedVanilla)
+<p align="center">
+[![Hits](https://hits.sh/github.com/WhispedVanilla/hits.svg?style=plastic&label=Customers%20Served&extraCount=322&color=669bcc&labelColor=e8eaf3)](https://hits.sh/github.com/WhispedVanilla/hits/)
+</p> 
 
 <p align="center"> 
  <source media=" (prefers-color-scheme: dark)" srcset="https://cdn.discordapp.com/attachments/1149492351329374262/1536528690756849715/Untitled373_20260810201055.png?ex=6a7bbb5b&is=6a7a69db&hm=72fd2f000dc2051623dedb12ddaef8bb00bb250acb990d5e9256b6af2c914bba&613c05ae7313" width="300">
