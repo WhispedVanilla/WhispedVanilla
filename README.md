@@ -5,4 +5,10 @@
   </picture width="700">
   <p align="center">
 <p align="center">
+  <details>
+<summary>Cool Dropdown</summary>
+hii!!
+</details>
+
+
   $\color{#D2DDCF}\text{ Cozy wip for December.. when im not lazy ok  }$
