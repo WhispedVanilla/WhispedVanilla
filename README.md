@@ -5,7 +5,9 @@
   </picture width="700">
   <p align="center">
     $\color{#A0B9E0}\text{ Mreow!! ⁰ᨵᩥ⁰ They ⸝⸝ She ⋮ C+H , W2int Always! }$
+    $\color{#D2DDCF}\text{ Slingshot Fict , I HEART MY TWINS<3 }$
     <p align="center">
+      
   <p align="center">
   <img src="https://64.media.tumblr.com/8b5fe4b7c67f0bc9685c68cb32d83bf3/87dd58dea22cb741-c4/s100x200/1865db65a8488634b87259cb8ab57d6cfc2fdbf8.gifv" alt="Demo GIF" width="100" />   <img src="https://64.media.tumblr.com/3e4208b3dcfd26b608f6d7dbbff13570/87dd58dea22cb741-c0/s100x200/79832ff3fa83349e758bb651c7a12f7bddfd93dd.gifv" alt="Demo GIF" width="100" />
 </p>
