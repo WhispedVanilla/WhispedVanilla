@@ -9,7 +9,7 @@
 <details>
   <summary> </summary>
   
-<a href="https://github.com">@pt-hall-of-media</a>
+<a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>
 
 </details>
 
