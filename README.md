@@ -5,7 +5,7 @@
   </picture width="700">
   <p align="center">
   <details>
-< p align="center"><summary>Cool Dropdown</summary>
+<p align="center"><summary>Cool Dropdown</summary>
 hii!!
 </details>
 
