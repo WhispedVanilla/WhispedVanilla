@@ -33,7 +33,7 @@
 <p align="center">
   $\color{#A0B9E0}\text{ Int Freely, just don't be weird  ⸝⸝ Low Social Battery , Iwcuf }$
  $\color{#D2DDCF}\text{ More info on other Socials , Read them for More!  }$
-
+$\color{#A0B9E0}\text{ 5ノ30 𑄝੭ }$
 
 
   $\color{#D2DDCF}\text{ Cozy wip for December.. when im not lazy ok  }$
