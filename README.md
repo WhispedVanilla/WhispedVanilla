@@ -26,7 +26,8 @@
 
 </div>
 
-
+<p align="center">
+  $\color{#A0B9E0}\text{ Anyone is free to int, just dont be a weirdo ⸝⸝  }$
 
 
 
