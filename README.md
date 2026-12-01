@@ -11,7 +11,7 @@
   <p align="center">
   <img src="https://64.media.tumblr.com/8b5fe4b7c67f0bc9685c68cb32d83bf3/87dd58dea22cb741-c4/s100x200/1865db65a8488634b87259cb8ab57d6cfc2fdbf8.gifv" alt="Demo GIF" width="100" />   <img src="https://64.media.tumblr.com/3e4208b3dcfd26b608f6d7dbbff13570/87dd58dea22cb741-c0/s100x200/79832ff3fa83349e758bb651c7a12f7bddfd93dd.gifv" alt="Demo GIF" width="100" />
 <p align="center">
-  <img src="https://64.media.tumblr.com/e6e4fcc7b46ca6b6aee8b7db50ae4aaf/1d36840e20634177-38/s100x200/4a889320c4436b5296bbff1a566fc71100f8f5e3.gifv" alt="Demo GIF" width="50" />   <img src="https://64.media.tumblr.com/2201cc570fd281641967a3f787f5c367/1d36840e20634177-0d/s100x200/b31e3bee9e56c5bc358dcb5d2ec3addd0b5fe9e4.gifv" alt="Demo GIF" width="50" />
+  <img src="https://64.media.tumblr.com/e6e4fcc7b46ca6b6aee8b7db50ae4aaf/1d36840e20634177-38/s100x200/4a889320c4436b5296bbff1a566fc71100f8f5e3.gifv" alt="Demo GIF" width="125" />   <img src="https://64.media.tumblr.com/2201cc570fd281641967a3f787f5c367/1d36840e20634177-0d/s100x200/b31e3bee9e56c5bc358dcb5d2ec3addd0b5fe9e4.gifv" alt="Demo GIF" width="125" />
 </p>
 
 
