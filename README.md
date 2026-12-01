@@ -4,7 +4,7 @@
  <img alt="Profile Banner" src="https://i.postimg.cc/Hj1pSR29/IMG-8814.jpg" 
   </picture width="700">
   <p align="center">
-    $\color{#A0B9E0}\text{ Mreow!! ⁰ᨵᩥ⁰ They ⸝⸝ She ⋮ Lvl 300+ Sling Main}$
+    $\color{#A0B9E0}\text{ Mreow!! ⁰ᨵᩥ⁰ They ⸝⸝ She ⋮ C+H , W2int Always! }$
     <p align="center">
 <div align="center">
 
