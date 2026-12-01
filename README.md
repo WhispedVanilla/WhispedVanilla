@@ -9,10 +9,7 @@
 <details>
   <summary>Click to expand</summary>
   <br>
-  
-  * Item 1
-  * Item 2
-  * Item 3
+  hi!!
 
 </details>
 
