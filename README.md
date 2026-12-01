@@ -1,5 +1,5 @@
 <p align="center">
-[![Hits](https://hits.sh/github.com/WhispedVanilla/hits.svg?style=plastic&label=Customers%20Served&extraCount=322&color=669bcc&labelColor=e8eaf3)](https://hits.sh/github.com/WhispedVanilla/hits/)
+<a href="https://hits.sh/github.com/WhispedVanilla/hits/"><img alt="Hits" src="https://hits.sh/github.com/WhispedVanilla/hits.svg?style=plastic&label=Customers%20Served&extraCount=322&color=669bcc&labelColor=e8eaf3"/></a>
 </p> 
 
 <p align="center"> 
