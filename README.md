@@ -7,7 +7,7 @@
     <div align="center"
       
   <details>
-<p align="center"><summary>Cool Dropdown</summary>
+<summary>Cool Dropdown</summary>
 hii!!
 </details>
 
