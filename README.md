@@ -20,7 +20,7 @@
 <details>
   <summary> </summary>
   
-<a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> <a href="https://github.com/pt-of-awesomeness">@pt-of-awesomeness</a> <a href="https://github.com/fans-town">@fans-town</a> <a href="https://github.com/pt-medals">@pt-medals</a> <a href="https://github.com/cosplaytown">@cosplaytown</a>
+<a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> <a href="https://github.com/pt-of-awesomeness">@pt-of-awesomeness</a> <a href="https://github.com/fans-town">@fans-town</a> <a href="https://github.com/pt-medals">@pt-medals</a> <a href="https://github.com/cosplaytown">@cosplaytown</a> <a href="https://github.com/ponychievements">@ponychievements</a> <a href="https://github.com/ponytown-rewards">@ponytowns-rewards</a> <a href="https://github.com/pt-nominations">@pt-nominations</a> <a href="https://github.com/kaotown">@kaotown</a> <a href="https://github.com/casinotown">@casinotown</a> <a href="https://github.com/piddlesjet">@piddlesjet</a> <a href="https://github.com/pony-town-nominations">@pony-town-nominations</a>   
 
 </details>
 
