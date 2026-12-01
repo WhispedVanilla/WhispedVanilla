@@ -7,7 +7,7 @@
     $\color{#A0B9E0}\text{ Mreow!! ⁰ᨵᩥ⁰ They ⸝⸝ She ⋮ C+H , W2int Always! }$
     <p align="center">
   <p align="center">
-  <img src="https://64.media.tumblr.com/953a72cca3e980228e4209430794d4f0/04f86b0b08649ac0-3b/s1280x1920/fb52668ec7aadb758f231f9c982f7c028a018848.gifv" alt="Demo GIF" width="600" />
+  <img src="https://64.media.tumblr.com/3e4208b3dcfd26b608f6d7dbbff13570/87dd58dea22cb741-c0/s100x200/79832ff3fa83349e758bb651c7a12f7bddfd93dd.gifv" alt="Demo GIF" width="300" />
 </p>
 
 
