@@ -1,8 +1,6 @@
 
 ![Customers Served](https://komarev.com/ghpvc/?username=WhispedVanilla)
-<p align="center"
-<a href="https://hits.sh/github.com/whispedvanilla/"><img alt="Hits" src="https://hits.sh/github.com/whispedvanilla.svg?label=%F0%9D%91%9D%F0%9D%91%9F%F0%9D%91%8E%F0%9D%91%A6%F0%9D%91%92%F0%9D%91%9F%F0%9D%91%A0%20%E2%84%8E%F0%9D%91%92%F0%9D%91%8E%F0%9D%91%9F%F0%9D%91%91&color=7D7F5B&labelColor=E3DA73&logo=slug"/></a>
-</p>
+
 <p align="center"> 
  <source media=" (prefers-color-scheme: dark)" srcset="https://cdn.discordapp.com/attachments/1149492351329374262/1536528690756849715/Untitled373_20260810201055.png?ex=6a7bbb5b&is=6a7a69db&hm=72fd2f000dc2051623dedb12ddaef8bb00bb250acb990d5e9256b6af2c914bba&613c05ae7313" width="300">
  <source media=" (prefers-color-scheme: light)" srcset="https://cdn.discordapp.com/attachments/1149492351329374262/1536528690756849715/Untitled373_20260810201055.png?ex=6a7bbb5b&is=6a7a69db&hm=72fd2f000dc2051623dedb12ddaef8bb00bb250acb990d5e9256b6af2c914bba&613c05ae7313" width="300">
