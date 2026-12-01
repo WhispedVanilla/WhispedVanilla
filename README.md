@@ -27,7 +27,7 @@
 </div>
 
 <p align="center">
-  $\color{#A0B9E0}\text{ Int Freely!  ⸝⸝ Low Social Battery , Iwcuf }$
+  $\color{#A0B9E0}\text{ Int Freely, just don't be weird  ⸝⸝ Low Social Battery , Iwcuf }$
 
 
 
