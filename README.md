@@ -9,7 +9,7 @@
 <details>
   <summary> </summary>
   <br>
-  [@pt-hall-of-media](https://github.com/pt-hall-of-media)
+  I HATE DROPDOWNS
 
 </details>
 
