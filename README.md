@@ -9,7 +9,7 @@
 <details>
   <summary> </summary>
   <br>
-  @pt-hall-of-media
+  @pt-hall-of-media , @pt-of-awesomeness
 
 </details>
 
