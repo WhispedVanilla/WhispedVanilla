@@ -4,7 +4,7 @@
  <img alt="Profile Banner" src="https://i.postimg.cc/Hj1pSR29/IMG-8814.jpg" 
   </picture width="700">
   <p align="center">
-    $\color{#D2DDCF}\text{ Mreow!! ⁰ᨵᩥ⁰ They ⸝⸝ She}$
+    $\color{#A0B9E0}\text{ Mreow!! ⁰ᨵᩥ⁰ They ⸝⸝ She}$
     <p align="center">
 <div align="center">
 
