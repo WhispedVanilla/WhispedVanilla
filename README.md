@@ -32,7 +32,7 @@
 
 <p align="center">
   $\color{#A0B9E0}\text{ Int Freely, just don't be weird  ⸝⸝ Low Social Battery , Iwcuf }$
-
+ $\color{#D2DDCF}\text{ More info on other Socials , Read them for More!  }$
 
 
 
