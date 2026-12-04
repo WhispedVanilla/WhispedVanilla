@@ -32,7 +32,7 @@
 
 <p align="center">
   $\color{#A0B9E0}\text{ Int Freely, just don't be weird }$  ⸝⸝  $\color{#D2DDCF}\text{ Low Social Battery , Iwcuf }$
- $\color{#D2DDCF}\text{ More info on other Socials }$ , $\color{#A0B9E0}\text{ Read them for More!  }$
+ $\color{#D2DDCF}\text{ Better info on other Socials }$ , $\color{#A0B9E0}\text{ Read them for More!}$
 $\color{#D2DDCF}\text{ 5ノ30 𑄝੭ }$
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cat+Paw&duration=2500&pause=1000&color=A0B9E0&center=true&width=435&lines=%E2%80%98+Can%E2%80%99t+catch+Me+%2C+Better+Dodge!++%E2%80%98;%E2%80%98+Guess+you+couldn%E2%80%99t+catch+Me!+%E2%80%98+" alt="Typing SVG" /></a>
  <img alt="Profile Banner" src="https://i.postimg.cc/R0yJHMjy/Untitled434-20261201072411.png" 
